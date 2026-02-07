@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+kafka-python
+structlog
+python-json-logger
+numpy
+scikit-learn
